@@ -1,39 +1,45 @@
 [
   {
+    "full_name": "cheipstudio-cmyk/cheip-os",
+    "stargazers_count": 868,
+    "open_issues_count": 69,
+    "forks_count": 65
+  },
+  {
     "full_name": "vxcontrol/pentagi",
-    "stargazers_count": 35679,
-    "open_issues_count": 86,
-    "forks_count": 5818
+    "stargazers_count": 35897,
+    "open_issues_count": 90,
+    "forks_count": 5883
   },
   {
     "full_name": "Jakeschincariol/instagram-agent-skill",
-    "stargazers_count": 11997,
-    "open_issues_count": 84,
-    "forks_count": 1852
+    "stargazers_count": 12637,
+    "open_issues_count": 90,
+    "forks_count": 1969
   },
   {
     "full_name": "cobanov/PS5LM",
-    "stargazers_count": 891,
-    "open_issues_count": 29,
-    "forks_count": 82
+    "stargazers_count": 907,
+    "open_issues_count": 24,
+    "forks_count": 85
   },
   {
     "full_name": "K-Dense-AI/scientific-agent-skills",
-    "stargazers_count": 59540,
-    "open_issues_count": 102,
-    "forks_count": 5190
+    "stargazers_count": 59944,
+    "open_issues_count": 103,
+    "forks_count": 5222
   },
   {
     "full_name": "ran-j/PS2Recomp",
-    "stargazers_count": 3950,
-    "open_issues_count": 236,
-    "forks_count": 274
+    "stargazers_count": 3962,
+    "open_issues_count": 249,
+    "forks_count": 280
   },
   {
     "full_name": "boykopovar/AnyPS5",
-    "stargazers_count": 63730,
-    "open_issues_count": 2161,
-    "forks_count": 6214
+    "stargazers_count": 63814,
+    "open_issues_count": 1661,
+    "forks_count": 6226
   },
   {
     "full_name": "sergigp/yarrtube",
@@ -51,43 +57,43 @@
     "full_name": "sergey-pronin/Awesome-Vulnerability-Research",
     "stargazers_count": 1388,
     "open_issues_count": 3,
-    "forks_count": 170
+    "forks_count": 169
   },
   {
     "full_name": "rmyndharis/OpenWA",
-    "stargazers_count": 17661,
-    "open_issues_count": 3,
-    "forks_count": 4126
+    "stargazers_count": 17755,
+    "open_issues_count": 5,
+    "forks_count": 4155
   },
   {
     "full_name": "bilawalsidhu/gods-eye-view",
-    "stargazers_count": 68061,
-    "open_issues_count": 456,
-    "forks_count": 13543
+    "stargazers_count": 68516,
+    "open_issues_count": 444,
+    "forks_count": 13656
   },
   {
     "full_name": "bashalarmistalt/decimen-optical-transfer",
-    "stargazers_count": 7090,
+    "stargazers_count": 7101,
     "open_issues_count": 32,
-    "forks_count": 843
+    "forks_count": 842
   },
   {
     "full_name": "projectdiscovery/depx",
     "stargazers_count": 207,
-    "open_issues_count": 3,
+    "open_issues_count": 8,
     "forks_count": 21
   },
   {
     "full_name": "img2threejs/img2threejs",
-    "stargazers_count": 22692,
-    "open_issues_count": 129,
-    "forks_count": 1924
+    "stargazers_count": 22878,
+    "open_issues_count": 132,
+    "forks_count": 1948
   },
   {
     "full_name": "Ignitetechnologies/BurpSuite-For-Pentester",
     "stargazers_count": 2652,
     "open_issues_count": 5,
-    "forks_count": 522
+    "forks_count": 521
   },
   {
     "full_name": "millionco/reactbench",
@@ -103,9 +109,9 @@
   },
   {
     "full_name": "Crosstalk-Solutions/project-nomad",
-    "stargazers_count": 44921,
-    "open_issues_count": 237,
-    "forks_count": 4641
+    "stargazers_count": 45094,
+    "open_issues_count": 229,
+    "forks_count": 4662
   },
   {
     "full_name": "philschmid/self-learning-skill",
@@ -115,51 +121,51 @@
   },
   {
     "full_name": "shadcn/improve",
-    "stargazers_count": 12269,
+    "stargazers_count": 12285,
     "open_issues_count": 20,
-    "forks_count": 499
+    "forks_count": 501
   },
   {
     "full_name": "odysseus-dev/odysseus",
-    "stargazers_count": 96154,
-    "open_issues_count": 1640,
-    "forks_count": 2082
+    "stargazers_count": 96195,
+    "open_issues_count": 1645,
+    "forks_count": 2090
   },
   {
     "full_name": "dstotijn/hetty",
-    "stargazers_count": 12560,
+    "stargazers_count": 12561,
     "open_issues_count": 52,
-    "forks_count": 823
+    "forks_count": 821
   },
   {
     "full_name": "garrytan/gbrain",
-    "stargazers_count": 33882,
-    "open_issues_count": 435,
-    "forks_count": 5075
+    "stargazers_count": 34048,
+    "open_issues_count": 455,
+    "forks_count": 5099
   },
   {
     "full_name": "manaflow-ai/cmux",
-    "stargazers_count": 29088,
-    "open_issues_count": 13883,
-    "forks_count": 2724
+    "stargazers_count": 29114,
+    "open_issues_count": 14501,
+    "forks_count": 2735
   },
   {
     "full_name": "rohitg00/ai-engineering-from-scratch",
-    "stargazers_count": 81567,
-    "open_issues_count": 72,
-    "forks_count": 14688
+    "stargazers_count": 82151,
+    "open_issues_count": 73,
+    "forks_count": 14843
   },
   {
     "full_name": "thelounge/thelounge",
-    "stargazers_count": 6383,
+    "stargazers_count": 6385,
     "open_issues_count": 338,
     "forks_count": 798
   },
   {
     "full_name": "steipete/agent-scripts",
-    "stargazers_count": 7581,
-    "open_issues_count": 1,
-    "forks_count": 676
+    "stargazers_count": 7591,
+    "open_issues_count": 0,
+    "forks_count": 678
   },
   {
     "full_name": "juliohm/awesome-brazil-data",
@@ -169,14 +175,8 @@
   },
   {
     "full_name": "mattpocock/sandcastle",
-    "stargazers_count": 9407,
-    "open_issues_count": 157,
-    "forks_count": 1007
-  },
-  {
-    "full_name": "garrytan/gstack",
-    "stargazers_count": 142477,
-    "open_issues_count": 51,
-    "forks_count": 21210
+    "stargazers_count": 9463,
+    "open_issues_count": 97,
+    "forks_count": 1016
   }
 ]
